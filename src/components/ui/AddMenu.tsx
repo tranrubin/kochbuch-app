@@ -1,10 +1,9 @@
-import { Camera, ClipboardPaste, PenLine, X } from 'lucide-react'
+import { ClipboardPaste, PenLine, X } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 
 const ACTIONS = [
   { to: '/new', label: 'Selbst schreiben', hint: 'Rezept von Hand anlegen', Icon: PenLine, tone: 'bg-mint-200' },
   { to: '/import', label: 'Rezept einfügen', hint: 'Kopierten Text automatisch aufteilen', Icon: ClipboardPaste, tone: 'bg-lavender-200' },
-  { to: '/scan', label: 'Foto scannen', hint: 'Gericht per Kamera erkennen', Icon: Camera, tone: 'bg-peach-200' },
 ]
 
 export function AddMenu({ onClose }: { onClose: () => void }) {

@@ -32,25 +32,12 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // The 13 MB model stays out of precache so installing the app is quick
-        // on mobile data; it is runtime-cached on the first scan instead.
         globPatterns: ['**/*.{js,css,html,svg}', 'icons/*.png', 'seed/*.jpg'],
-        globIgnores: ['models/**'],
-        navigateFallbackDenylist: [/\/models\//],
         runtimeCaching: [
           {
             urlPattern: /^https:\/\/fonts\.(googleapis|gstatic)\.com\/.*/i,
             handler: 'CacheFirst',
             options: { cacheName: 'google-fonts', expiration: { maxEntries: 20, maxAgeSeconds: 60 * 60 * 24 * 365 } },
-          },
-          {
-            urlPattern: ({ url }) => url.pathname.includes('/models/mobilenet/'),
-            handler: 'CacheFirst',
-            options: {
-              cacheName: 'mobilenet-model',
-              expiration: { maxEntries: 12, maxAgeSeconds: 60 * 60 * 24 * 365 },
-              cacheableResponse: { statuses: [0, 200] },
-            },
           },
         ],
       },

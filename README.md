@@ -27,8 +27,6 @@ Auf dem iPhone geht es genauso über Safari → Teilen → „Zum Home-Bildschir
 - **Ziele**: Abnehmen, Zunehmen oder Halten — Rezepte werden passend gefiltert
 - **Kategorien**: Frühstück, Mittag, Abend, Getränke, Dessert — eigene
   Kategorien kannst du selbst anlegen
-- **Foto scannen**: Foto von einem Gericht aufnehmen, die App rät das Gericht
-  und schlägt passende Rezepte vor
 - **Koch-Assistent**: Chat, der dein eigenes Kochbuch durchsucht
   („Etwas mit Hähnchen", „Proteinreiches Frühstück")
 - **Sicherung**: Alle Rezepte samt Fotos als Datei exportieren und auf einem
@@ -72,10 +70,6 @@ npm test
 - **Jedes Gerät hat sein eigenes Kochbuch.** Es synchronisiert sich nicht
   automatisch. Zum Übertragen: auf dem alten Gerät sichern, Datei aufs neue
   Gerät bringen, dort einspielen.
-- **Die Foto-Erkennung ist begrenzt.** Sie läuft offline auf dem Handy und kennt
-  nur rund 40 gängige Gerichte (Pizza, Burger, Suppe, Eis …). Selbstgekochtes
-  erkennt sie meist nicht — dann sagt sie das ehrlich, statt zu raten. Beim
-  ersten Scan lädt sie einmalig ein 13-MB-Modell herunter, danach geht es offline.
 - **Nährwerte trägst du selbst ein.** Die App rechnet sie nicht aus den Zutaten
   aus.
 - **Die gesünderen Alternativen sind allgemeine Tipps**, keine Ernährungsberatung.
@@ -85,7 +79,7 @@ npm test
 ```
 src/
 ├── lib/          Logik: Zutaten-Parser, Portionsrechner, Suche,
-│                 Chat-Assistent, Foto-Erkennung, gesunde Alternativen
+│                 Chat-Assistent, gesunde Alternativen, Sicherung
 ├── data/         Beispielrezepte, Kategorien, Einheiten, Austausch-Tabelle
 ├── store/        Datenbank (IndexedDB) und Zugriffsfunktionen
 ├── components/   Wiederverwendbare Bausteine (Rezeptkarte, Nährwertbox …)

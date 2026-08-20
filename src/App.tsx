@@ -9,7 +9,6 @@ import { RecipesScreen } from './screens/RecipesScreen'
 import { RecipeDetailScreen } from './screens/RecipeDetailScreen'
 import { AddEditRecipeScreen } from './screens/AddEditRecipeScreen'
 import { PasteImportScreen } from './screens/PasteImportScreen'
-import { PhotoScanScreen } from './screens/PhotoScanScreen'
 import { FavoritesScreen } from './screens/FavoritesScreen'
 import { ChatScreen } from './screens/ChatScreen'
 import { ProfileScreen } from './screens/ProfileScreen'
@@ -49,7 +48,6 @@ export default function App() {
         <Route path="/recipe/:id/edit" element={<AddEditRecipeScreen />} />
         <Route path="/new" element={<AddEditRecipeScreen />} />
         <Route path="/import" element={<PasteImportScreen />} />
-        <Route path="/scan" element={<PhotoScanScreen />} />
         <Route path="/favorites" element={<FavoritesScreen />} />
         <Route path="/chat" element={<ChatScreen />} />
         <Route path="/profile" element={<ProfileScreen />} />
