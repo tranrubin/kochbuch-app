@@ -7,12 +7,21 @@ und funktioniert nach dem ersten Laden komplett ohne Internet.
 
 ## Auf dem Handy installieren (Android)
 
-1. Den Link oben im **Chrome** auf dem Handy öffnen
-2. Menü (drei Punkte oben rechts) → **„App installieren"** bzw. **„Zum Startbildschirm hinzufügen"**
+1. Den Link oben in **Chrome** öffnen — das ist wichtig, siehe Hinweis unten
+2. Menü (drei Punkte oben rechts) → **„App installieren"**
 3. Fertig — das Kochbuch liegt jetzt als Icon auf dem Startbildschirm und
    startet wie eine normale App, auch ohne Internet.
 
+> **Chrome benutzen, nicht Samsung Internet.** Beim Installieren baut der Browser
+> automatisch eine App-Hülle um die Seite. Samsung Internet erzeugt dabei eine
+> veraltete Hülle, die Google Play Protect mit „Unsichere App blockiert /
+> für eine ältere Android-Version entwickelt" abweist. Das betrifft nur diese
+> Hülle, nicht die App selbst — mit Chrome tritt es nicht auf.
+
 Auf dem iPhone geht es genauso über Safari → Teilen → „Zum Home-Bildschirm".
+
+Die App lässt sich auch **ohne Installation** einfach im Browser benutzen —
+der Link genügt, alle Funktionen sind vorhanden.
 
 ## Was die App kann
 
