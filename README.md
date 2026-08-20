@@ -1,7 +1,18 @@
 # Kochbuch
 
+**➜ App öffnen: https://tranrubin.github.io/kochbuch-app/**
+
 Dein persönliches Rezeptbuch als App — läuft im Browser, auch auf dem Handy,
 und funktioniert nach dem ersten Laden komplett ohne Internet.
+
+## Auf dem Handy installieren (Android)
+
+1. Den Link oben im **Chrome** auf dem Handy öffnen
+2. Menü (drei Punkte oben rechts) → **„App installieren"** bzw. **„Zum Startbildschirm hinzufügen"**
+3. Fertig — das Kochbuch liegt jetzt als Icon auf dem Startbildschirm und
+   startet wie eine normale App, auch ohne Internet.
+
+Auf dem iPhone geht es genauso über Safari → Teilen → „Zum Home-Bildschirm".
 
 ## Was die App kann
 
@@ -20,8 +31,10 @@ und funktioniert nach dem ersten Laden komplett ohne Internet.
   und schlägt passende Rezepte vor
 - **Koch-Assistent**: Chat, der dein eigenes Kochbuch durchsucht
   („Etwas mit Hähnchen", „Proteinreiches Frühstück")
+- **Sicherung**: Alle Rezepte samt Fotos als Datei exportieren und auf einem
+  anderen Handy wieder einspielen (Profil → „Sichern" / „Einspielen")
 
-## Starten
+## Selbst weiterentwickeln
 
 Einmalig die Pakete installieren:
 
@@ -35,11 +48,15 @@ Zum Entwickeln:
 npm run dev
 ```
 
-Fertige Version bauen und ansehen:
+Fertige Version bauen:
 
 ```bash
-npm run build && npm run preview
+npm run build
 ```
+
+Veröffentlichen: Der Inhalt von `dist/` kommt in den Branch `gh-pages`.
+Läuft die App unter einer anderen Adresse, muss `base` in `vite.config.ts`
+angepasst werden (oder `BASE_PATH=/ npm run build` für die Wurzel).
 
 Tests laufen lassen:
 
@@ -47,19 +64,14 @@ Tests laufen lassen:
 npm test
 ```
 
-## Auf dem Handy installieren
-
-1. Die gebaute App auf einen Webserver legen (der Ordner `dist/`)
-2. Im Chrome auf dem Handy öffnen
-3. Menü → „Zum Startbildschirm hinzufügen"
-
-Danach verhält sie sich wie eine normale App und funktioniert offline.
-
 ## Wichtig zu wissen
 
 - **Alles liegt nur auf deinem Gerät.** Kein Konto, kein Server, keine Cloud.
-  Wenn du den Browser-Speicher löschst, sind die Rezepte weg. Ein Export ist
-  noch nicht eingebaut.
+  Niemand außer dir sieht deine Rezepte. Wenn du den Browser-Speicher löschst,
+  sind sie allerdings weg — mach vorher eine Sicherung (Profil → „Sichern").
+- **Jedes Gerät hat sein eigenes Kochbuch.** Es synchronisiert sich nicht
+  automatisch. Zum Übertragen: auf dem alten Gerät sichern, Datei aufs neue
+  Gerät bringen, dort einspielen.
 - **Die Foto-Erkennung ist begrenzt.** Sie läuft offline auf dem Handy und kennt
   nur rund 40 gängige Gerichte (Pizza, Burger, Suppe, Eis …). Selbstgekochtes
   erkennt sie meist nicht — dann sagt sie das ehrlich, statt zu raten. Beim
